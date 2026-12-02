@@ -3,5 +3,5 @@
   "name": "Rev.69",
   "notes": "Pembaruan OTA dari GitHub: cek sekali sehari, konfirmasi di TV, pasang lewat ADB internal. Tampilan, rak, dan cuaca tidak diubah.",
   "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev69-ota.apk",
-  "sha256": "DF53DB57D584BC009F942D9880168F2469DBE180F70F5987A07B716CF47D583F"
+  "sha256": "D5B65060A068C31191DF4527E142E867A9B72AFD2F422AA0EE19219DBB868F1C"
 }
