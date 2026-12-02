@@ -1,7 +1,7 @@
 {
-  "version": 70,
-  "name": "Rev.70",
-  "notes": "Pengecekan update manual lewat Status TV; pemberitahuan 10 detik di tengah atas saat TV dinyalakan kalau ada update.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev70-manual.apk",
-  "sha256": "D4DB43EC8CA11ECE20349EB13610DF920EC654D316E4B16DE749A66DC0263B21"
+  "version": 71,
+  "name": "Rev.71",
+  "notes": "Dock rak aplikasi diperkecil, dipusatkan, dan digeser sedikit ke bawah seperti dock macOS. Pengecekan update tetap manual di Status TV.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev71-dock.apk",
+  "sha256": "F9F6D64CD923CC31FCBD1094135F286E93E01A77556D345CBE463CFDF071718F"
 }
