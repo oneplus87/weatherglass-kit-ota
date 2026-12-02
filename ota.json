@@ -1,7 +1,7 @@
 {
-  "version": 69,
-  "name": "Rev.69",
-  "notes": "Pembaruan OTA dari GitHub: cek sekali sehari, konfirmasi di TV, pasang lewat ADB internal. Tampilan, rak, dan cuaca tidak diubah.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev69-ota.apk",
-  "sha256": "D5B65060A068C31191DF4527E142E867A9B72AFD2F422AA0EE19219DBB868F1C"
+  "version": 70,
+  "name": "Rev.70",
+  "notes": "Pengecekan update manual lewat Status TV; pemberitahuan 10 detik di tengah atas saat TV dinyalakan kalau ada update.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev70-manual.apk",
+  "sha256": "D4DB43EC8CA11ECE20349EB13610DF920EC654D316E4B16DE749A66DC0263B21"
 }
