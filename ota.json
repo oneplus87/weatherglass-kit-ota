@@ -1,7 +1,7 @@
 {
-  "version": 72,
-  "name": "Rev.72",
-  "notes": "Rak aplikasi versi final: lebih ramping dan terpusat. Baris cek pembaruan pindah ke paling bawah Pengaturan, di bawah Status TV, Tentang, dan Pengaturan TV. Notifikasi saat TV menyala kini mengarah ke Pengaturan. Pengecekan tetap manual, tanpa pasang otomatis.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev72-dock.apk",
-  "sha256": "023D78F40DBB3DE0001A82B8E6EA22893CECF6A73EF8376403394D39D19EF1DF"
+  "version": 73,
+  "name": "Rev.73",
+  "notes": "Perbaikan tombol HOME di box onn/IndiHome: launcher bawaan tidak lagi merebut tombol HOME saat mode Weatherglass aktif. Tampilan dan semua fitur rev.72 tetap sama. Tombol Original dan watchdog tetap bisa mengembalikan launcher bawaan.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev73-homefix.apk",
+  "sha256": "682688047EC0D895351DC3BC7FEC58164630C37A5B0294F7CEE440999A3E3F5D"
 }
