@@ -3,5 +3,5 @@
   "name": "Rev.75",
   "notes": "Jam kembali ke tampilan split-flap seperti rev.73 (percobaan kartu jam rev.74 dibatalkan). Baru: tombol On/Off \"Panel aplikasi kanan\" di Pengaturan > Tampilan. Saat Off, panel dan gagang di tepi kanan disembunyikan dan tidak bisa dibuka dengan tombol arah. Default On.",
   "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev75-docktoggle.apk",
-  "sha256": "F83DDF77E12A57F2EE6C6ACE16C79BA7986F49CBB299166437544690B73BF317"
+  "sha256": "DEB61A89ED8BA4F2B4BB5462B43D12CD36CDA483D737330240039569217275D5"
 }
