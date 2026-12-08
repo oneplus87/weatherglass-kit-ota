@@ -1,7 +1,7 @@
 {
-  "version": 73,
-  "name": "Rev.73",
-  "notes": "Perbaikan tombol HOME di box onn/IndiHome: launcher bawaan tidak lagi merebut tombol HOME saat mode Weatherglass aktif. Tampilan dan semua fitur rev.72 tetap sama. Tombol Original dan watchdog tetap bisa mengembalikan launcher bawaan.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev73-homefix.apk",
-  "sha256": "682688047EC0D895351DC3BC7FEC58164630C37A5B0294F7CEE440999A3E3F5D"
+  "version": 75,
+  "name": "Rev.75",
+  "notes": "Jam kembali ke tampilan split-flap seperti rev.73 (percobaan kartu jam rev.74 dibatalkan). Baru: tombol On/Off \"Panel aplikasi kanan\" di Pengaturan > Tampilan. Saat Off, panel dan gagang di tepi kanan disembunyikan dan tidak bisa dibuka dengan tombol arah. Default On.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev75-docktoggle.apk",
+  "sha256": "F83DDF77E12A57F2EE6C6ACE16C79BA7986F49CBB299166437544690B73BF317"
 }
