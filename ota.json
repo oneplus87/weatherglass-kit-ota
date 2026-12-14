@@ -1,7 +1,7 @@
 {
-  "version": 75,
-  "name": "Rev.75",
-  "notes": "Jam kembali ke tampilan split-flap seperti rev.73 (percobaan kartu jam rev.74 dibatalkan). Baru: tombol On/Off \"Panel aplikasi kanan\" di Pengaturan > Tampilan. Saat Off, panel dan gagang di tepi kanan disembunyikan dan tidak bisa dibuka dengan tombol arah. Default On.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev75-docktoggle.apk",
-  "sha256": "DEB61A89ED8BA4F2B4BB5462B43D12CD36CDA483D737330240039569217275D5"
+  "version": 76,
+  "name": "Rev.76",
+  "notes": "Wallpaper video di slot \"Foto sendiri\": video diputar dari lokasi aslinya (tidak disalin), bisu, berulang; \"Gerakan\" Off menampilkan frame pertama sebagai gambar diam. Baru: baris \"Suara kursor\" di Pengaturan > Tampilan, tepat di bawah \"Suara Adzan\" - klik pendek ala PS5 saat kursor berpindah, default On, tetap bunyi walau \"Suara navigasi\" mati. Jam split-flap dan \"Panel aplikasi kanan\" tidak berubah.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev76-video-cursor.apk",
+  "sha256": "A816C29418060866999099D5A2E1B297A62EFE26D14A58606E89E50F89B1CA94"
 }
