@@ -1,7 +1,7 @@
 {
-  "version": 76,
-  "name": "Rev.76",
-  "notes": "Wallpaper video di slot \"Foto sendiri\": video diputar dari lokasi aslinya (tidak disalin), bisu, berulang; \"Gerakan\" Off menampilkan frame pertama sebagai gambar diam. Baru: baris \"Suara kursor\" di Pengaturan > Tampilan, tepat di bawah \"Suara Adzan\" - klik pendek ala PS5 saat kursor berpindah, default On, tetap bunyi walau \"Suara navigasi\" mati. Jam split-flap dan \"Panel aplikasi kanan\" tidak berubah.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev76-video-cursor.apk",
-  "sha256": "A816C29418060866999099D5A2E1B297A62EFE26D14A58606E89E50F89B1CA94"
+  "version": 77,
+  "name": "Rev.77",
+  "notes": "Suara tombol OK kini memakai klik pendek dari clicksoundeffect.mp3, menggantikan bunyi sintetis lama; tetap mengikuti \"Suara navigasi\" di Pengaturan > Tampilan. Adzan: Subuh/Fajr memakai \"Adzan Subuh Merdu\", sedangkan Dzuhur, Ashar, Maghrib dan Isya memakai \"Adzan dari Makkah\"; suara adzan lama hanya jadi cadangan. Fitur rev.76 (wallpaper video dan suara kursor PS5) tetap ada. Jam split-flap dan \"Panel aplikasi kanan\" tidak berubah.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev77-sound.apk",
+  "sha256": "260C5B1CE4F12B8A4F1BAB6C5BBA3804852F91FD14CF7DC7ED2E89C7BE36BDBF"
 }
