@@ -1,7 +1,7 @@
 {
-  "version": 79,
-  "name": "Rev.79",
-  "notes": "Jam dan cuaca/tanggal kini minimalis tanpa kartu kaca: angka Inter Thin gaya iOS sejajar ikon kanan atas dengan hairline champagne, tanggal Masehi lalu Hijriyah di bawahnya, cuaca teks saja tanpa ikon, dan ring CPU/RAM/Memori kecil berwarna di bawah blok jam menggantikan strip teks lama. Jadwal Shalat dikembalikan persis seperti rev.78 (timeline + pill + festival). Semua perbaikan kelancaran rev.78 tetap ada; tampilan selain itu, suara OK, adzan, wallpaper video, dan \"Panel aplikasi kanan\" tidak berubah.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev79-minimal.apk",
-  "sha256": "789D8D5FD265E81A39D1AACAE99C6F354C26E4ED9AB51151FB861C4E111D8D6A"
+  "version": 80,
+  "name": "Rev.80",
+  "notes": "Baris ikon kanan atas kini hanya WiFi, Cache, dan Settings (tombol HDMI dihapus), dengan fokus premium satu ring champagne tanpa tumpukan bloom/disc/sheen. Warna jam, cuaca, tanggal, dan teks ring kini menyesuaikan warna lokal wallpaper foto (gelap di langit terang, putih di latar gelap) dengan scrim lembut, jadi selalu terbaca jelas. Kotak Jadwal Shalat dibuat selebar angka jam dengan kaca lebih bening dan hitung mundur Ramadhan/Idul Fitri/Idul Adha di baris bawahnya di dalam kotak yang sama. Jam minimal + ring sistem (rev.79), semua performa rev.78, suara OK/adzan, wallpaper video, dan \"Panel aplikasi kanan\" tetap.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev80-premium.apk",
+  "sha256": "369EA68FE2C2906EB71135EBBFDB8D3EAE4CD6DC4EBB11677F3404594291FAF7"
 }
