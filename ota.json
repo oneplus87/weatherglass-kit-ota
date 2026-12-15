@@ -1,7 +1,7 @@
 {
-  "version": 77,
-  "name": "Rev.77",
-  "notes": "Suara tombol OK kini memakai klik pendek dari clicksoundeffect.mp3, menggantikan bunyi sintetis lama; tetap mengikuti \"Suara navigasi\" di Pengaturan > Tampilan. Adzan: Subuh/Fajr memakai \"Adzan Subuh Merdu\", sedangkan Dzuhur, Ashar, Maghrib dan Isya memakai \"Adzan dari Makkah\"; suara adzan lama hanya jadi cadangan. Fitur rev.76 (wallpaper video dan suara kursor PS5) tetap ada. Jam split-flap dan \"Panel aplikasi kanan\" tidak berubah.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev77-sound.apk",
-  "sha256": "260C5B1CE4F12B8A4F1BAB6C5BBA3804852F91FD14CF7DC7ED2E89C7BE36BDBF"
+  "version": 78,
+  "name": "Rev.78",
+  "notes": "Perbaikan kelancaran: layar diam jauh lebih ringan (kilau kaca tiap 2 detik, denyut manik shalat hanya 10 menit sebelum waktunya, wallpaper foto/video diam tidak digambar ulang), navigasi rak dan scroll Semua Aplikasi kira-kira dua kali lebih cepat selesai dari rev.77 (bitmap cache untuk tile/kartu yang diam, langit ditahan selama slide, ekor animasi dipotong). Tampilan, suara tombol OK, adzan Subuh/Makkah, wallpaper video, dan \"Panel aplikasi kanan\" tidak berubah. Catatan jujur: di GPU kelas Mali-G31 animasi tetap belum 60 fps penuh, tetapi jauh lebih ringan dari rev.77.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev78-smooth.apk",
+  "sha256": "D46D0C095E1D55AA67CFEEFD048BA374535416CAADA4A431F741262AEAEDD0FE"
 }
