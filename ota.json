@@ -1,7 +1,7 @@
 {
-  "version": 78,
-  "name": "Rev.78",
-  "notes": "Perbaikan kelancaran: layar diam jauh lebih ringan (kilau kaca tiap 2 detik, denyut manik shalat hanya 10 menit sebelum waktunya, wallpaper foto/video diam tidak digambar ulang), navigasi rak dan scroll Semua Aplikasi kira-kira dua kali lebih cepat selesai dari rev.77 (bitmap cache untuk tile/kartu yang diam, langit ditahan selama slide, ekor animasi dipotong). Tampilan, suara tombol OK, adzan Subuh/Makkah, wallpaper video, dan \"Panel aplikasi kanan\" tidak berubah. Catatan jujur: di GPU kelas Mali-G31 animasi tetap belum 60 fps penuh, tetapi jauh lebih ringan dari rev.77.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev78-smooth.apk",
-  "sha256": "D46D0C095E1D55AA67CFEEFD048BA374535416CAADA4A431F741262AEAEDD0FE"
+  "version": 79,
+  "name": "Rev.79",
+  "notes": "Jam dan cuaca/tanggal kini minimalis tanpa kartu kaca: angka Inter Thin gaya iOS sejajar ikon kanan atas dengan hairline champagne, tanggal Masehi lalu Hijriyah di bawahnya, cuaca teks saja tanpa ikon, dan ring CPU/RAM/Memori kecil berwarna di bawah blok jam menggantikan strip teks lama. Jadwal Shalat dikembalikan persis seperti rev.78 (timeline + pill + festival). Semua perbaikan kelancaran rev.78 tetap ada; tampilan selain itu, suara OK, adzan, wallpaper video, dan \"Panel aplikasi kanan\" tidak berubah.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev79-minimal.apk",
+  "sha256": "789D8D5FD265E81A39D1AACAE99C6F354C26E4ED9AB51151FB861C4E111D8D6A"
 }
