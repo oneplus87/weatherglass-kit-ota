@@ -1,7 +1,7 @@
 {
-  "version": 83,
-  "name": "Rev.83",
-  "notes": "Baris Jadwal Shalat dikembalikan seperti semula (ikon ring outline, nama biasa, jam di kolom kanan setelah garis vertikal dengan sel champagne untuk shalat berikutnya); gaya editorial (disc pastel, nama kapital, jam besar) dibatalkan. Tanggal Ramadhan dan Idul Adha kini selalu tampil seperti Idul Fitri di baris festival dalam kotak yang sama. Sisanya tetap rev.82: chip countdown lonceng, kotak kaca bening selebar angka jam, ring tersebar rata, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, jam minimal, performa rev.78, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev83-restore.apk",
-  "sha256": "B6A041D4B8AF876280EB8D39DD8539EDFB41A88E1E553A97F39DBF2C5BA594F5"
+  "version": 84,
+  "name": "Rev.84",
+  "notes": "Chip countdown Jadwal Shalat kini menyebut nama shalat berikutnya (mis. \"Isya dalam 49 menit\") setelah ikon lonceng, dengan penyesuaian ukuran otomatis bila teksnya panjang agar tetap di dalam kotak. Sisanya tetap rev.83: baris shalat klasik, tanggal festival selalu tampil, kotak kaca bening selebar angka jam sejajar lurus, ring tersebar rata, jam minimal tipis, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev84-chip.apk",
+  "sha256": "975E6E065D48EE66B9069AF8C2C32BE4F3FCB0DF61964CBAD73393B59B2A88FB"
 }
