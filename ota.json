@@ -1,7 +1,7 @@
 {
-  "version": 84,
-  "name": "Rev.84",
-  "notes": "Chip countdown Jadwal Shalat kini menyebut nama shalat berikutnya (mis. \"Isya dalam 49 menit\") setelah ikon lonceng, dengan penyesuaian ukuran otomatis bila teksnya panjang agar tetap di dalam kotak. Sisanya tetap rev.83: baris shalat klasik, tanggal festival selalu tampil, kotak kaca bening selebar angka jam sejajar lurus, ring tersebar rata, jam minimal tipis, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev84-chip.apk",
-  "sha256": "975E6E065D48EE66B9069AF8C2C32BE4F3FCB0DF61964CBAD73393B59B2A88FB"
+  "version": 85,
+  "name": "Rev.85",
+  "notes": "Dynamic Island ala iOS saat musik diputar: pill kaca bening di tengah atas yang melebar berisi cover, judul-artis, waveform, progress dengan waktu berjalan/sisa, dan transport prev/play-pause/next — kini bisa difokuskan dan dioperasikan dengan remote (ATAS dari rak, KIRI/KANAN memilih, OK menjalankan; ATAS lagi ke WiFi/Cache/Settings). Pill ringkas menampilkan judul lagu + equalizer. Kartu musik lama di bawah Jadwal Shalat dihapus. Ringan: layer kecil khusus memakai data sesi musik yang sudah ada dan tidak tampil saat tidak ada musik. Sisanya tetap rev.84: chip countdown bernama, baris shalat klasik, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev85-island.apk",
+  "sha256": "94C44B4DE8F71E9CF0C4644A9D0D7935E00C2319654E39615E610AF47545CA60"
 }
