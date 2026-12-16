@@ -1,7 +1,7 @@
 {
-  "version": 82,
-  "name": "Rev.82",
-  "notes": "Perbaikan tombol HOME di TV yang launcher bawaannya mengalahkan role HOME (mis. ZTE B866F dengan tvlauncher berpriority 2): pin HOME kini digeneralisasi ke launcher bawaan tercatat mana pun yang terbukti berpriority lebih tinggi, diterapkan otomatis saat beralih mode, boot, dan update, jadi HOME tetap membuka Weatherglass setelah bolak-balik mode. Isi rev.81 (kolom sejajar jam, ring selebar kotak) dan seluruh rev.80/79/78 tetap: jam minimal, tinta adaptif foto, tombol premium tanpa HDMI, ring sistem, suara OK/adzan, wallpaper video, performa, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev82-homefix.apk",
-  "sha256": "99AE1C51B2F7B1A01AB81EEFC67BF0D978553D6511493D0CA186D10FD7B16903"
+  "version": 83,
+  "name": "Rev.83",
+  "notes": "Baris Jadwal Shalat dikembalikan seperti semula (ikon ring outline, nama biasa, jam di kolom kanan setelah garis vertikal dengan sel champagne untuk shalat berikutnya); gaya editorial (disc pastel, nama kapital, jam besar) dibatalkan. Tanggal Ramadhan dan Idul Adha kini selalu tampil seperti Idul Fitri di baris festival dalam kotak yang sama. Sisanya tetap rev.82: chip countdown lonceng, kotak kaca bening selebar angka jam, ring tersebar rata, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, jam minimal, performa rev.78, dan \"Panel aplikasi kanan\".",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev83-restore.apk",
+  "sha256": "B6A041D4B8AF876280EB8D39DD8539EDFB41A88E1E553A97F39DBF2C5BA594F5"
 }
