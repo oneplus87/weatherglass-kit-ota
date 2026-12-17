@@ -1,7 +1,7 @@
 {
-  "version": 86,
-  "name": "Rev.86",
-  "notes": "Polesan Dynamic Island: latar panel melebar kini kaca bening seperti kotak Jadwal Shalat (teks adaptif wallpaper), pill sedikit turun dari tepi atas, pill ringkas melebar mengikuti judul lagu utuh dengan sisa menit di samping equalizer, dan fokus kontrol menjadi kapsul kaca meluncur ala iOS dengan glyph emas (menggantikan ring api berputar yang dibatalkan). Sisanya tetap rev.85: island dengan transport yang bisa difokuskan remote, kartu musik lama terhapus, jam minimal, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev86-capsule.apk",
-  "sha256": "CD1A3B3BDAAB56FB340DF1882ED54D5D314EEAA1A0CFDA499BC091FC01C88C58"
+  "version": 87,
+  "name": "Rev.87",
+  "notes": "Perbaikan tombol HOME di box ZTE B866F (INTERNAL): firmware-nya mengabaikan role HOME dan preferred activity Weatherglass TV, sehingga HOME tetap kembali ke launcher bawaan di mode Free My TV, dan mematikan launcher bawaan hanya memindahkannya ke drawer EBS lalu FallbackHome. Kini mekanisme penahan tombol HOME (yang sebelumnya hanya untuk box SDMC) juga aktif untuk remote ZTE dan model B866F*, hanya di mode Free My TV; mode Original tetap mengembalikan HOME ke launcher bawaan seperti semula. Perangkat lain termasuk DV8910 tidak berubah dan tetap memakai jalur HOME normal. Sisanya tetap rev.86: Dynamic Island kaca bening dengan judul lagu utuh + sisa menit dan fokus kapsul ala iOS, jam minimal, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev87-homekey.apk",
+  "sha256": "99FA725FB4185B39BE321323E3B41F978BA44F3BE88AF21AD512171F3BF1D4EE"
 }
