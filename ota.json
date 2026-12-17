@@ -1,7 +1,7 @@
 {
-  "version": 85,
-  "name": "Rev.85",
-  "notes": "Dynamic Island ala iOS saat musik diputar: pill kaca bening di tengah atas yang melebar berisi cover, judul-artis, waveform, progress dengan waktu berjalan/sisa, dan transport prev/play-pause/next — kini bisa difokuskan dan dioperasikan dengan remote (ATAS dari rak, KIRI/KANAN memilih, OK menjalankan; ATAS lagi ke WiFi/Cache/Settings). Pill ringkas menampilkan judul lagu + equalizer. Kartu musik lama di bawah Jadwal Shalat dihapus. Ringan: layer kecil khusus memakai data sesi musik yang sudah ada dan tidak tampil saat tidak ada musik. Sisanya tetap rev.84: chip countdown bernama, baris shalat klasik, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev85-island.apk",
-  "sha256": "94C44B4DE8F71E9CF0C4644A9D0D7935E00C2319654E39615E610AF47545CA60"
+  "version": 86,
+  "name": "Rev.86",
+  "notes": "Polesan Dynamic Island: latar panel melebar kini kaca bening seperti kotak Jadwal Shalat (teks adaptif wallpaper), pill sedikit turun dari tepi atas, pill ringkas melebar mengikuti judul lagu utuh dengan sisa menit di samping equalizer, dan fokus kontrol menjadi kapsul kaca meluncur ala iOS dengan glyph emas (menggantikan ring api berputar yang dibatalkan). Sisanya tetap rev.85: island dengan transport yang bisa difokuskan remote, kartu musik lama terhapus, jam minimal, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev86-capsule.apk",
+  "sha256": "CD1A3B3BDAAB56FB340DF1882ED54D5D314EEAA1A0CFDA499BC091FC01C88C58"
 }
