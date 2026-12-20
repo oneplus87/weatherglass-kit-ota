@@ -1,7 +1,7 @@
 {
-  "version": 88,
-  "name": "Rev.88",
-  "notes": "Preset rak aplikasi bawaan kini memakai urutan persis 192.168.1.13 (tizentube.cobalt, m3uiptv, dopaminetv, aurastream, gvision.v3, ion.tv, rblive.tv, fornax.vortex, adixtream.app, mbox.tv, cineflow.app, tokoapp.store), diterapkan sekali otomatis di perangkat baru maupun lama (versi preset 2), supaya pemasangan di TV baru langsung tampil dengan susunan rak yang sama tanpa menyusun manual lagi. Aplikasi dari daftar yang belum terpasang dilewati dan slotnya diisi otomatis; perangkat yang tidak memasang satu pun dari aplikasi itu susunannya tidak ditimpa; susunan manual lewat Settings > Shelf setelah penerapan sekali ini tetap dihormati. Sisanya tetap rev.87: perbaikan tombol HOME box ZTE/B866F lewat penahan tombol HOME di mode Free My TV, Dynamic Island kaca bening dengan judul lagu utuh + sisa menit dan fokus kapsul ala iOS, jam minimal, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev88-shelf.apk",
-  "sha256": "EAB4C2986A81A0CC07B7CAF13BEA9A09B2FD484040E75F59041EAB0681EC3010"
+  "version": 89,
+  "name": "Rev.89",
+  "notes": "Pengambilan-alih home saat boot di box terkunci (SDMC/ZTE/B866F) dipercepat dari 10 detik menjadi 3 detik setelah Android selesai boot, dengan satu kali coba-ulang 5 detik kemudian bila ADB bawaan TV belum siap, supaya Weatherglass TV lebih cepat mengambil alih dari launcher operator yang dibuka firmware paling pertama saat TV dinyalakan. Kilasan launcher bawaan sesaat saat power-on tetap ada (sistem yang membukanya paling pertama), tetapi kini hanya sekitar 3 detik setelah boot selesai. Sisanya tetap rev.88: preset rak aplikasi sama dengan 192.168.1.13, perbaikan tombol HOME box ZTE/B866F, Dynamic Island kaca bening dengan judul lagu utuh + sisa menit dan fokus kapsul ala iOS, jam minimal, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev89-bootfast.apk",
+  "sha256": "3A66329ACFF361864D90184C6FA36C11B1166448E1E73857349DD6F857D4F002"
 }
