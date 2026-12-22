@@ -1,7 +1,7 @@
 {
-  "version": 91,
-  "name": "Rev.91",
-  "notes": "Warna ring CPU pada diagram info sistem diganti menjadi biru azure (#35A5FF), supaya ketiga ring masing-masing berbeda warna: CPU biru, RAM tetap warna aksen langit seperti sebelumnya, dan Memori tetap hijau. Label CPU, halo, disc, dan titik ujung arc ikut biru mengikuti warna ringnya. Sisanya tetap rev.90: ring luxury bezel jam (persen saja, kecil, sejajar lurus dengan ujung angka jam), Jadwal Shalat premium dalam ukuran kotak lama dengan countdown teks polos di bawah garis pembatas dan shalat berikutnya sebagai baris utama berprogress, garis bawah digit jam terhapus, boot takeover 3 detik untuk box terkunci, preset rak sama dengan 192.168.1.13, perbaikan tombol HOME ZTE/B866F, Dynamic Island kaca bening dengan judul lagu utuh + sisa menit dan fokus kapsul ala iOS, jam minimal tipis, kotak selebar jam, tinta adaptif foto, tanpa HDMI + fokus premium, pin HOME generik, performa rev.78, dan \"Panel aplikasi kanan\".",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev91-cpubiru.apk",
-  "sha256": "93390D5E65A905A97285FDB9B8BEE185455FB6B5CDFDC8F3AD60F5089A6D7A6E"
+  "version": 92,
+  "name": "Rev.92",
+  "notes": "Font angka jam besar diganti menjadi Raleway Thin (asset fonts/RalewayThin.ttf). Style, posisi, ukuran, layout, dan elemen lain tetap persis rev.91; hanya paint angka jam utama yang berubah — jam layar utama, clockPaint HomeView lain, dan screensaver. Font teks lain tetap Inter, dengan fallback otomatis ke Inter Thin bila font Raleway tidak tersedia. Sisanya tetap rev.91: ring CPU biru azure, RAM aksen langit, Memori hijau, Jadwal Shalat premium, boot takeover 3 detik, preset rak 192.168.1.13, perbaikan tombol HOME ZTE/B866F, Dynamic Island, dan seluruh fitur rev.90 ke bawah.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev92-raleway.apk",
+  "sha256": "6894EF7A3222FFBD7D27470D80584D51F96525779EC8F7FAC40433633DD56067"
 }
