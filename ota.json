@@ -1,7 +1,7 @@
 {
-  "version": 92,
-  "name": "Rev.92",
-  "notes": "Font angka jam besar diganti menjadi Raleway Thin (asset fonts/RalewayThin.ttf). Style, posisi, ukuran, layout, dan elemen lain tetap persis rev.91; hanya paint angka jam utama yang berubah — jam layar utama, clockPaint HomeView lain, dan screensaver. Font teks lain tetap Inter, dengan fallback otomatis ke Inter Thin bila font Raleway tidak tersedia. Sisanya tetap rev.91: ring CPU biru azure, RAM aksen langit, Memori hijau, Jadwal Shalat premium, boot takeover 3 detik, preset rak 192.168.1.13, perbaikan tombol HOME ZTE/B866F, Dynamic Island, dan seluruh fitur rev.90 ke bawah.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev92-raleway.apk",
-  "sha256": "6894EF7A3222FFBD7D27470D80584D51F96525779EC8F7FAC40433633DD56067"
+  "version": 94,
+  "name": "Rev.94",
+  "notes": "Menu Wallpaper baru di sebelah tombol WiFi pada baris tombol pojok kanan atas. OK membuka panel kaca dengan preview langsung foto yang difokuskan. Panel membaca foto dari memori internal TV dan semua volume MediaStore termasuk flashdisk, menampilkan thumbnail, nama, sumber TV/USB, dan tanda centang pada wallpaper aktif. Navigasi Atas/Bawah mengganti preview, Kiri/Back menutup. OK pada foto menyalinnya ke folder aplikasi (tetap ada setelah flashdisk dicabut), mengaktifkan tema Foto sendiri, dan menerapkannya saat itu juga dengan pembaruan tinta/glass. Izin foto diminta dari HomeActivity bila belum diberikan. Font jam tetap Inter Thin seperti rev.91; seluruh fitur rev.91 ke bawah tidak berubah.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev94-wallpapermenu.apk",
+  "sha256": "013F3150937AA084F6741CC94F4E7B19049AF7074CCFC7D0943D5FDF4464B145"
 }
