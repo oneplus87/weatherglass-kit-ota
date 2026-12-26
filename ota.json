@@ -1,7 +1,7 @@
 {
-  "version": 96,
-  "name": "Rev.96",
-  "notes": "Ikon tombol Wallpaper baru: gambar vektor modern berupa bingkai foto rounded corner dengan matahari dan siluet pegunungan, emas seperti tombol WiFi/cache/Settings dan terang champagne saat fokus. Sekaligus menerbitkan perubahan rev.95: wallpaper foto sendiri tidak lagi disalin ke folder privat aplikasi — cukup 1 file gambar asli di folder Pictures/flashdisk yang dipakai langsung sebagai tema Foto sendiri dan bisa dihapus lewat file manager (salinan lama dihapus otomatis; foto dari flashdisk hanya tampil selama flashdisk terpasang). Menu Wallpaper di sebelah WiFi dengan preview langsung tetap sama; seluruh fitur rev.94 ke bawah tidak berubah.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev96-wallpapericon.apk",
-  "sha256": "83D9F9B0E77286AE192BC305C9710F4973DA5EB1B037FBC1101101558CFDFABC"
+  "version": 101,
+  "name": "Rev.101",
+  "notes": "Tiga perubahan sejak rev.96. (1) Trafik jaringan di atas kanan dock menggantikan info kurs: kecepatan download (segitiga emas turun) dan upload (naik) dalam B/s sampai GB/s, diperbarui tiap 2 detik; baris kurs di atas dock dihapus (kartu Kurs di drawer tetap ada). (2) Drawer memakai konsep Champagne Glass: pintasan-pintasan bermedali lingkaran gelap ber-ring emas dengan ring/label champagne saat fokus, kartu cuaca & kurs ber-rim champagne tipis, tanda derajat dan grafik suhu emas, chip hari ini bercucian emas, baris kurs bergaris pembatas dengan pill perubahan berwarna lembut. (3) Ikon Bersihkan cache kini roket garis vertikal gaya mockup C awal: outline emas sederhana seberat glyph pojok lain, api oranye dan tiga garis kecepatan vertikal di bawah ekor. Seluruh fitur rev.96 ke bawah tidak berubah; rev.97-100 tidak terbit tersendiri.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev101-rocketline.apk",
+  "sha256": "5DDBE94F8F7D3B983524C8381DD6CD8EBF3DC590E583AE56477D52896BCAC1B2"
 }
