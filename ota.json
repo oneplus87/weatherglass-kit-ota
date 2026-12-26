@@ -1,7 +1,7 @@
 {
-  "version": 101,
-  "name": "Rev.101",
-  "notes": "Tiga perubahan sejak rev.96. (1) Trafik jaringan di atas kanan dock menggantikan info kurs: kecepatan download (segitiga emas turun) dan upload (naik) dalam B/s sampai GB/s, diperbarui tiap 2 detik; baris kurs di atas dock dihapus (kartu Kurs di drawer tetap ada). (2) Drawer memakai konsep Champagne Glass: pintasan-pintasan bermedali lingkaran gelap ber-ring emas dengan ring/label champagne saat fokus, kartu cuaca & kurs ber-rim champagne tipis, tanda derajat dan grafik suhu emas, chip hari ini bercucian emas, baris kurs bergaris pembatas dengan pill perubahan berwarna lembut. (3) Ikon Bersihkan cache kini roket garis vertikal gaya mockup C awal: outline emas sederhana seberat glyph pojok lain, api oranye dan tiga garis kecepatan vertikal di bawah ekor. Seluruh fitur rev.96 ke bawah tidak berubah; rev.97-100 tidak terbit tersendiri.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev101-rocketline.apk",
-  "sha256": "5DDBE94F8F7D3B983524C8381DD6CD8EBF3DC590E583AE56477D52896BCAC1B2"
+  "version": 102,
+  "name": "Rev.102",
+  "notes": "Ikon tombol Bersihkan cache diganti dari roket garis vertikal (rev.101) ke tongkat sihir (mockup konsep C dari cache-icon-mockups.html): tongkat diagonal emas dengan knob, bintang besar berkilau di ujungnya, dan bintang kecil serta titik-titik kilau di sekitarnya — digambar vektor dari Path yang dipakai ulang, tanpa aset baru, dan serasi dengan set tombol WiFi/Wallpaper/Settings. Fungsi tombol tidak berubah. Seluruh isi rev.101 (trafik jaringan di atas dock, drawer Champagne Glass, roket yang kini diganti) tetap berlaku kecuali ikon cache ini.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev102-magicwand.apk",
+  "sha256": "396A5104B818B8ECFE0954F7936A3EE12C5D10F879265553F007C89AE0C132BE"
 }
