@@ -1,7 +1,7 @@
 {
-  "version": 102,
-  "name": "Rev.102",
-  "notes": "Ikon tombol Bersihkan cache diganti dari roket garis vertikal (rev.101) ke tongkat sihir (mockup konsep C dari cache-icon-mockups.html): tongkat diagonal emas dengan knob, bintang besar berkilau di ujungnya, dan bintang kecil serta titik-titik kilau di sekitarnya — digambar vektor dari Path yang dipakai ulang, tanpa aset baru, dan serasi dengan set tombol WiFi/Wallpaper/Settings. Fungsi tombol tidak berubah. Seluruh isi rev.101 (trafik jaringan di atas dock, drawer Champagne Glass, roket yang kini diganti) tetap berlaku kecuali ikon cache ini.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev102-magicwand.apk",
-  "sha256": "396A5104B818B8ECFE0954F7936A3EE12C5D10F879265553F007C89AE0C132BE"
+  "version": 103,
+  "name": "Rev.103",
+  "notes": "Label tombol tongkat sihir diganti dari \"Bersihkan cache\" menjadi \"Bersihkan sampah\" (terjemahan Indonesia, termasuk padanan aksinya \"Clear caches\" di Settings agar konsisten). Bahasa lain tidak berubah (EN tetap \"Clear cache\"), teks toast hasil pembersihan tetap menyebut cache secara teknis, dan fungsi tombol sama. Seluruh isi rev.102 tetap berlaku: ikon tongkat sihir mockup konsep C, drawer Champagne Glass, dan trafik jaringan di atas dock menggantikan info kurs.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev103-sampahlabel.apk",
+  "sha256": "ADB7AF318872A001621181D01BC2C70438DF3BE7F5FEFDE1B81D38B45FF66367"
 }
