@@ -1,7 +1,7 @@
 {
-  "version": 103,
-  "name": "Rev.103",
-  "notes": "Label tombol tongkat sihir diganti dari \"Bersihkan cache\" menjadi \"Bersihkan sampah\" (terjemahan Indonesia, termasuk padanan aksinya \"Clear caches\" di Settings agar konsisten). Bahasa lain tidak berubah (EN tetap \"Clear cache\"), teks toast hasil pembersihan tetap menyebut cache secara teknis, dan fungsi tombol sama. Seluruh isi rev.102 tetap berlaku: ikon tongkat sihir mockup konsep C, drawer Champagne Glass, dan trafik jaringan di atas dock menggantikan info kurs.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev103-sampahlabel.apk",
-  "sha256": "ADB7AF318872A001621181D01BC2C70438DF3BE7F5FEFDE1B81D38B45FF66367"
+  "version": 106,
+  "name": "Rev.106",
+  "notes": "Dua perubahan sejak rev.103. (1) Optimalisasi ringan tanpa mengubah tampilan: thumbnail menu Wallpaper kini di-decode di thread latar (tidak lagi di UI thread), decode foto wallpaper sendiri dibatasi 1920x1080 seperti backdrop, sampling trafik jaringan hanya berjalan di layout jam, dan MP3 adzan di-encode ulang mono 80 kbps (durasi tetap) sehingga APK menyusut dari 10,17 MB menjadi 6,98 MB. (2) Ikon trafik jaringan yang sempat menjadi panah & baki di rev.105 kini diganti panah bergagang mockup konsep B: panah emas turun untuk unduh dan naik untuk unggah, satu stroke vektor yang dipakai ulang. Seluruh isi rev.103 tetap berlaku (label Bersihkan sampah, ikon tongkat sihir, drawer Champagne Glass, trafik jaringan di atas dock); rev.104 dan rev.105 tidak terbit tersendiri.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev106-shaftarrow.apk",
+  "sha256": "B45DF10F5CC97701D9E27C0FCC809EBAF398B24C641F0555055CF2CB6786DDDA"
 }
