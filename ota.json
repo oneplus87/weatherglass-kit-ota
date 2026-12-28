@@ -1,7 +1,7 @@
 {
-  "version": 106,
-  "name": "Rev.106",
-  "notes": "Dua perubahan sejak rev.103. (1) Optimalisasi ringan tanpa mengubah tampilan: thumbnail menu Wallpaper kini di-decode di thread latar (tidak lagi di UI thread), decode foto wallpaper sendiri dibatasi 1920x1080 seperti backdrop, sampling trafik jaringan hanya berjalan di layout jam, dan MP3 adzan di-encode ulang mono 80 kbps (durasi tetap) sehingga APK menyusut dari 10,17 MB menjadi 6,98 MB. (2) Ikon trafik jaringan yang sempat menjadi panah & baki di rev.105 kini diganti panah bergagang mockup konsep B: panah emas turun untuk unduh dan naik untuk unggah, satu stroke vektor yang dipakai ulang. Seluruh isi rev.103 tetap berlaku (label Bersihkan sampah, ikon tongkat sihir, drawer Champagne Glass, trafik jaringan di atas dock); rev.104 dan rev.105 tidak terbit tersendiri.",
-  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev106-shaftarrow.apk",
-  "sha256": "B45DF10F5CC97701D9E27C0FCC809EBAF398B24C641F0555055CF2CB6786DDDA"
+  "version": 109,
+  "name": "Rev.109",
+  "notes": "Tiga perubahan sejak rev.106. (1) Menu Wallpaper kini selalu memuat ulang daftar foto dari MediaStore setiap kali dibuka, jadi wallpaper baru hasil unduhan (misalnya dari Toko App) langsung muncul tanpa perlu menutup aplikasi. (2) Tampilan menu Wallpaper memakai konsep Liquid Glass Melayang: panel kaca frosted beradius besar dengan rim terang, preview beradius lembut dengan pill nama foto melayang di kiri-bawahnya, dan baris fokus kaca putih susu dengan rim champagne terang. (3) Seluruh teks menu Wallpaper kini bahasa Indonesia: subtitle \"Foto dari TV dan flashdisk\", footer \"OK untuk memakai · ← untuk menutup\", toast \"Wallpaper diperbarui\", serta teks memuat/tidak ada foto/izin. Seluruh isi rev.106 tetap berlaku (ikon panah bergagang, optimalisasi ringan, label Bersihkan sampah, ikon tongkat sihir, drawer Champagne Glass); rev.107 dan rev.108 tidak terbit tersendiri.",
+  "apk": "https://raw.githubusercontent.com/oneplus87/weatherglass-kit-ota/main/FreeMyTV-rev109-liquidglass-id.apk",
+  "sha256": "F1755777DA8E92EC85C8BF54FF18FAEB21A86A97CAA251848DEFC54F9FCB8F07"
 }
